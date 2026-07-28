@@ -1,0 +1,20 @@
+[
+  {
+    "id": "1783988925635-20roq9",
+    "source": "Abyssal",
+    "name": "Test",
+    "email": "a@b.com",
+    "message": "hi",
+    "createdAt": "2026-07-14T00:28:45.635Z",
+    "read": true
+  },
+  {
+    "id": "test-1",
+    "source": "Test",
+    "name": "Emir",
+    "email": "emir@test.com",
+    "message": "Merhaba admin testi",
+    "createdAt": "2026-07-14T00:28:41.1846435Z",
+    "read": true
+  }
+]
